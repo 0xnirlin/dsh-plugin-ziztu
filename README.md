@@ -68,7 +68,8 @@ Layout: `index.js` is the Host half (connection, tool registration, the settings
 
 ## Links
 
+- Ziztu Clip Maker (YouTube, Twitch & Kick streams): https://getziztu.com/clipper
+- Ziztu Clip Maker MCP (`https://getziztu.com/mcp/clips`): https://getziztu.com/docs/mcp/clips
+- Ziztu MCP docs (all servers): https://getziztu.com/docs/mcp
 - Ziztu: https://getziztu.com
-- Setup guide: https://getziztu.com/connect/deepseek-harness
-- Ziztu MCP docs: https://getziztu.com/docs/mcp
 - Issues: https://github.com/0xnirlin/dsh-plugin-ziztu/issues
